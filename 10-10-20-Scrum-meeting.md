@@ -29,3 +29,11 @@ Made basic functionality for accounts (creating, logging in, passwords).
 Serverless issues. Data to be ported over.
 **What to do next?**
 Working on backend user creation and sign-in.
+
+# Jarred
+**What has member been working on?**
+Learning Node and getting familiar with software.
+**What issues have arisen?**
+Software issues.
+**What to do next?**
+Continuing to learn Node and help more with backend.
