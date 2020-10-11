@@ -30,7 +30,7 @@ Serverless issues. Data to be ported over.
 **What to do next?**
 Working on backend user creation and sign-in.
 
-# Jarred
+# Randall
 **What has member been working on?**
 Learning Node and getting familiar with software.
 **What issues have arisen?**
